@@ -1,0 +1,68 @@
+# Tools and docs only. No plugin code, models, textures, builds or game files.
+
+# build output
+bin/
+obj/
+dist/
+*.dll
+*.pdb
+*.zip
+
+# the plugin and the Thunderstore package are not published here
+plugin/
+package/
+
+# test mods and helpers: never published
+testmods/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Unity: only Assets/Editor, the shader sources, Packages and ProjectSettings are kept
+unity/Library/
+unity/Temp/
+unity/Logs/
+unity/obj/
+unity/UserSettings/
+unity/Import/
+unity/Import*/
+unity/Bundles/
+unity/Assets/Plugins/
+unity/Assets/LL/*
+!unity/Assets/LL/Shaders/
+unity/*.log
+unity/ProjectSettings/ProjectSettings.asset
+unity/ProjectSettings/QualitySettings.asset
+*.asset
+*.prefab
+*.controller
+*.overrideController
+*.anim
+*.mat
+*.unity3d
+!unity/ProjectSettings/*.asset
+unity/ProjectSettings/ProjectSettings.asset
+unity/ProjectSettings/QualitySettings.asset
+
+# models, rips and renders
+*.pmx
+*.npz
+*.blend
+*.blend1
+*.fbx
+*.fbm/
+*.obj
+*.stl
+*.3mf
+*.bin
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.psd
+docs/art/
+docs/ingame/
+package/icon.png
